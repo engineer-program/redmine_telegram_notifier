@@ -205,3 +205,10 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Other files
+mailling_users.txt
+readme.txt
+test.py
+tg_bot.py
+main.py
